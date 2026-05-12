@@ -1,0 +1,2 @@
+# Turkey in NYT and The Guardian
+In this project we will discover Turkey on the news. Our target is newspaper articles from the last 10 years. We chosen New York Times from United State and The Guardian from Europa England. We will make web scrabing and we will use API Key to take the article. We will make sentiment analysis. We use the frequency of words to answer the some questions.  We will analyze the views of America and Europe regarding Turkiye over the last 10 years.
